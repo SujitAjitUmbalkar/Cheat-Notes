@@ -17,7 +17,7 @@ Microservice
 
 ---
 
-# 2. Why API Gateway?
+# 2. Why API Gateway..?
 
 ✅ Single Entry Point
 
@@ -45,7 +45,7 @@ Create a Spring Boot project.
 
 ### Step 2
 
-Add dependencies
+Add cloud dependencies
 
 * Spring Cloud Gateway
 * Eureka Client (optional)
@@ -91,7 +91,7 @@ Matching Service
 
 ---
 
-# 4. Spring Cloud Gateway Building Blocks
+# 4. Spring Cloud Gateway Building Blocks.
 
 ## 1. Route
 

@@ -1,4 +1,4 @@
-# RestClient Notes (Spring Boot)
+# RestClient Notes
 
 ## 1. What is RestClient?
 

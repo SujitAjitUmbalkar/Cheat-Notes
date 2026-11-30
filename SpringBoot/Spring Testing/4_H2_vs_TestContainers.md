@@ -2,7 +2,7 @@ When testing a Spring Boot application, database choice matters because differen
 
 # 1. Why configure a separate test database instead of real db?
 
-* We usually do not use the real production database for tests because:
+We usually do not use the real production database for tests because:
 
 * tests may delete or modify real data
 * tests should run independently

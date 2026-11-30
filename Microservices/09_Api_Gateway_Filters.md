@@ -6,7 +6,7 @@ A **Gateway Filter** is a component that **intercepts an HTTP request or respons
 ### Uses
 
 * Authentication
-* Logging
+* Logging,
 * Header Manipulation
 * URL Rewriting
 * Retry

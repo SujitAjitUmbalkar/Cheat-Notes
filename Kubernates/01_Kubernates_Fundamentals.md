@@ -11,7 +11,6 @@ Container 1
 Container 2
 Container 3
 Container 4
-Container 5
 ```
 
 You can manage them manually or with Docker Compose.

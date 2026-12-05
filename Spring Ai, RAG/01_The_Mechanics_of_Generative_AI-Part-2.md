@@ -1,4 +1,6 @@
 
+# **Additional Generative AI Concepts – Future Reference Notes**
+
 ## **1. Prompt Engineering**
 
 Prompt Engineering is the process of writing effective instructions to get the desired output from an AI model.
